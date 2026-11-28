@@ -1,0 +1,3 @@
+/home/rostislav/Рабочий стол/Курсовая/build/CMakeFiles/poos_pt.dir
+/home/rostislav/Рабочий стол/Курсовая/build/CMakeFiles/edit_cache.dir
+/home/rostislav/Рабочий стол/Курсовая/build/CMakeFiles/rebuild_cache.dir

@@ -1,0 +1,26 @@
+Тема курсовой: Разработка программного обеспечения для создания и обработки сведений о продаже товара.
+
+Структурная файловая блок-схема.
+
+poos_pt/
+├── CMakeLists.txt
+├── README.md
+├── include/
+│   ├── sale.h
+│   ├── auth.h
+│   ├── storage.h
+│   ├── sales_service.h
+│   └── input.h
+├── src/
+│   ├── main.cpp
+│   ├── auth.cpp
+│   ├── storage.cpp
+│   ├── sales_service.cpp
+│   └── input.cpp
+├── data/
+│   ├── .gitkeep
+│   └── auth.dat          # создаётся при первой настройке
+├── build/                # каталог сборки
+├── sales.dat             # создаётся программой
+├── selected_sales.dat    # создаётся программой
+└── sales.tmp             # временный файл при безопасной записи
